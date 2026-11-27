@@ -1,0 +1,12 @@
+{
+  "name": "wee-little-lambs-grove",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/dev.mjs --dist"
+  },
+  "description": "Five-page static child care center website with local-network preview; no third-party runtime dependencies."
+}
